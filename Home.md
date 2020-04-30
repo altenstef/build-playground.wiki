@@ -4,7 +4,10 @@ On this wiki you can find instructions on how to build the playground image for 
 
 Table of contents: 
  * [Setup](https://github.com/altenstef/build-playground/wiki/2.-Setup)
+   * Setup your system prior to building
  * [Build](https://github.com/altenstef/build-playground/wiki/3.-Build)
+   * Build the image (Mandatory prior to the playground)
  * Run 
+   * Run & test it prior to the playground start. (Optional prior to the playground)
 
 Start with [Setup](https://github.com/altenstef/build-playground/wiki/2.-Setup)
