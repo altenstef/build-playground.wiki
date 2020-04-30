@@ -6,3 +6,5 @@ Table of contents:
  * [Setup](https://github.com/altenstef/build-playground/wiki/2.-Setup)
  * [Build](https://github.com/altenstef/build-playground/wiki/3.-Build)
  * Run 
+
+Start with [Setup](https://github.com/altenstef/build-playground/wiki/2.-Setup)
