@@ -4,5 +4,5 @@ On this wiki you can find instructions on how to build the playground image for 
 
 Table of contents: 
  * [Setup](https://github.com/altenstef/build-playground/wiki/Setup)
- * Build
+ * [Build](https://github.com/altenstef/build-playground/wiki/3.-Build)
  * Run 
