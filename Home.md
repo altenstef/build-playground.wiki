@@ -6,8 +6,8 @@ Table of contents:
  * [Setup](https://github.com/altenstef/build-playground/wiki/2.-Setup)
    * Setup your system prior to building
  * [Build](https://github.com/altenstef/build-playground/wiki/3.-Build)
-   * Build the image (Mandatory prior to the playground)
- * Run 
-   * Run & test it prior to the playground start. (Optional prior to the playground)
+   * Build the image 
+ * [Run](https://github.com/altenstef/build-playground/wiki/4.-Run) 
+   * Run & test it prior to the playground start. 
 
 Start with [Setup](https://github.com/altenstef/build-playground/wiki/2.-Setup)
