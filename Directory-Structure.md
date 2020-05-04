@@ -1,7 +1,7 @@
 # Directory structure
 For advanced users who want to change something or if you just want to know where to find stuff, i'll try to give you an overview of the setup that is used for this playground:
 
-Directory Structure: (leaving out not-important files)
+Directory Structure: (leaving out irrelevant files)
 ```
 * build-playground      | Root folder containing the archive in this repository
   * bblayers.conf       | pre-configured yocto layer configuration file. is copied into the docker container.
